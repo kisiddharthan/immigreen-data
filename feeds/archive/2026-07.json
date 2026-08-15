@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-07-29T16:06:06Z",
+  "generatedAt": "2026-08-15T04:20:20Z",
   "source": {
     "publisher": "U.S. Department of State",
     "bulletinType": "Employment-Based Visa Bulletin",
     "sourceURL": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2026/visa-bulletin-for-july-2026.html",
-    "retrievedAt": "2026-07-29T16:06:06Z"
+    "retrievedAt": "2026-08-15T04:20:20Z"
   },
   "entries": [
     {
@@ -54,8 +54,8 @@
       "bulletinMonth": "2026-07-01",
       "category": "EB-2",
       "country": "India",
-      "finalActionDate": "2015-06-01",
-      "filingDate": "2015-08-01"
+      "finalActionDate": "U",
+      "filingDate": "2015-01-15"
     },
     {
       "bulletinMonth": "2026-07-01",

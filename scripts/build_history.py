@@ -101,7 +101,8 @@ def build_history() -> list[dict[str, Any]]:
         )
 
     archive_files = sorted(
-        ARCHIVE_DIRECTORY.glob("*.json")
+        ARCHIVE_DIRECTORY.glob("*.json"),
+        key=lambda path: path.name,
     )
 
     if not archive_files:
@@ -112,6 +113,10 @@ def build_history() -> list[dict[str, Any]]:
     entries_by_key: dict[
         tuple[str, str, str],
         dict[str, Any],
+    ] = {}
+    entry_sources: dict[
+        tuple[str, str, str],
+        Path,
     ] = {}
 
     for archive_file in archive_files:
@@ -127,12 +132,16 @@ def build_history() -> list[dict[str, Any]]:
             key = unique_key(entry)
 
             if key in entries_by_key:
-                print(
-                    "Replacing duplicate history entry: "
-                    f"{key}"
+                previous_source = entry_sources[key]
+
+                raise ValueError(
+                    "Duplicate history entry found for "
+                    f"{key}: {archive_file.name} conflicts with "
+                    f"{previous_source.name}."
                 )
 
             entries_by_key[key] = entry
+            entry_sources[key] = archive_file
 
     history = sorted(
         entries_by_key.values(),
