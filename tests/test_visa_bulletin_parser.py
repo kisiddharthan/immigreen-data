@@ -22,7 +22,7 @@ def july_2026_feed(tmp_path: Path) -> dict:
                 "visa-bulletin-for-july-2026.html"
             ),
             "--html-file",
-            "tests/fixtures/july-2026-official.html",
+            "tests/fixtures/visa-bulletins/2026-07-official.html",
             "--output",
             str(output_file),
         ],

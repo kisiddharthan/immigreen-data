@@ -51,7 +51,6 @@ BULLETINS = {
             "visa-law0/visa-bulletin/2026/"
             "visa-bulletin-for-october-2025.html"
         ),
-        html_file=Path("fixtures/october-2025-official.html"),
     ),
     "2025-11": BulletinBackfill(
         month="2025-11",
@@ -60,7 +59,6 @@ BULLETINS = {
             "visa-law0/visa-bulletin/2026/"
             "visa-bulletin-for-november-2025.html"
         ),
-        html_file=Path("fixtures/november-2025-official.html"),
     ),
     "2025-12": BulletinBackfill(
         month="2025-12",
@@ -69,7 +67,6 @@ BULLETINS = {
             "visa-law0/visa-bulletin/2026/"
             "visa-bulletin-for-december-2025.html"
         ),
-        html_file=Path("fixtures/december-2025-official.html"),
     ),
     "2026-01": BulletinBackfill(
         month="2026-01",
@@ -78,7 +75,6 @@ BULLETINS = {
             "visa-law0/visa-bulletin/2026/"
             "visa-bulletin-for-january-2026.html"
         ),
-        html_file=Path("fixtures/january-2026-official.html"),
     ),
     "2026-02": BulletinBackfill(
         month="2026-02",
@@ -87,7 +83,6 @@ BULLETINS = {
             "visa-law0/visa-bulletin/2026/"
             "visa-bulletin-for-february-2026.html"
         ),
-        html_file=Path("fixtures/february-2026-official.html"),
     ),
     "2026-03": BulletinBackfill(
         month="2026-03",
@@ -96,7 +91,6 @@ BULLETINS = {
             "visa-law0/visa-bulletin/2026/"
             "visa-bulletin-for-march-2026.html"
         ),
-        html_file=Path("fixtures/march-2026-official.html"),
     ),
     "2026-04": BulletinBackfill(
         month="2026-04",
@@ -105,7 +99,6 @@ BULLETINS = {
             "visa-law0/visa-bulletin/2026/"
             "visa-bulletin-for-april-2026.html"
         ),
-        html_file=Path("fixtures/april-2026-official.html"),
     ),
     "2026-05": BulletinBackfill(
         month="2026-05",
@@ -114,7 +107,6 @@ BULLETINS = {
             "visa-law0/visa-bulletin/2026/"
             "visa-bulletin-for-may-2026.html"
         ),
-        html_file=Path("fixtures/may-2026-official.html"),
     ),
     "2026-06": BulletinBackfill(
         month="2026-06",
@@ -123,7 +115,6 @@ BULLETINS = {
             "visa-law0/visa-bulletin/2026/"
             "visa-bulletin-for-june-2026.html"
         ),
-        html_file=Path("fixtures/june-2026-official.html"),
     ),
     "2026-07": BulletinBackfill(
         month="2026-07",
@@ -132,7 +123,6 @@ BULLETINS = {
             "visa-law0/visa-bulletin/2026/"
             "visa-bulletin-for-july-2026.html"
         ),
-        html_file=Path("tests/fixtures/july-2026-official.html"),
     ),
 }
 
